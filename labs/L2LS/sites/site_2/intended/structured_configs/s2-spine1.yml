@@ -6,7 +6,9 @@ aaa_root:
 banners:
   motd: 'You shall not pass. Unless you are authorized. Then you shall pass.
 
-    EOF'
+    EOF
+
+    '
 config_end: true
 daemon_terminattr:
   cvaddrs:
@@ -118,6 +120,15 @@ local_users:
   sha512_password: $6$arista$ml2t.vE.zjPh0cNhhFuCIfWjkd/rnrE3fhZTtD4QfyE92ayyfyXR/wcR5L5l3Dl4bZcAuHP66mXbQEcCZ7fQ5.
   ssh_key: ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCxL5k3irpJknC+70Kuy9lZI0LWs8gsackIteqCz17+c4vO90tCXP/Tmm73+DLzttIVWI5pp35vNqCMn5LVjBXIkiCYPD+i2VCZdzi/pPDzGUJonfwJ3oFg0BFEeLEFgC0zDSH95Uuos1OF0o9ur71foV2FJiTH5o7tcDZU+uQ7GrPOsdR6NkkWLVUOsoNjhf4KxTBBzSCGk7uTdLiGCMLzVqjLQxyjzDQg9+Q2DRjXUsQj4qssuUNt4fonB/hd4zpGYm8pSQfpLcyzI6ObUAn8DCrJE4WZiFEJF/Y2EjLBx1xcwGJkU3DPdbboEhFTpqg1OkwMgaikvbLmIPQvX9DF
     arista@melb-auto-workshop-28-2e419c35-eos
+logging:
+  vrfs:
+  - name: default
+    source_interface: Management0
+    hosts:
+    - name: 10.200.0.108
+      protocol: udp
+    - name: 10.200.1.108
+      protocol: udp
 loopback_interfaces:
 - name: Loopback0
   description: ROUTER_ID
